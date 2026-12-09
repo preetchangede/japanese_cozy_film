@@ -1,0 +1,234 @@
+{
+ "version": 1,
+ "fps": 24,
+ "width": 3840,
+ "height": 2160,
+ "head_black": 12,
+ "total_frames": 1584,
+ "picture_frames": 1440,
+ "shots": [
+  {
+   "idx": 0,
+   "key": "01",
+   "name": "Morning Hills",
+   "src_in": 0,
+   "frames": 192,
+   "tl_in": 12,
+   "level": -24.0,
+   "comp": {
+    "over_db": 10.0,
+    "ratio": 3.0
+   }
+  },
+  {
+   "idx": 1,
+   "key": "02",
+   "name": "The Open Door",
+   "src_in": 0,
+   "frames": 168,
+   "tl_in": 204,
+   "level": -20.0,
+   "comp": {
+    "over_db": 10.0,
+    "ratio": 3.0
+   }
+  },
+  {
+   "idx": 2,
+   "key": "03",
+   "name": "Water Rings",
+   "src_in": 0,
+   "frames": 168,
+   "tl_in": 372,
+   "level": -22.0,
+   "comp": {
+    "over_db": 10.0,
+    "ratio": 3.0
+   }
+  },
+  {
+   "idx": 3,
+   "key": "04",
+   "name": "A Second Cup",
+   "src_in": 0,
+   "frames": 192,
+   "tl_in": 540,
+   "level": -23.0,
+   "comp": {
+    "over_db": 7.0,
+    "ratio": 4.0
+   }
+  },
+  {
+   "idx": 4,
+   "key": "05",
+   "name": "Someone Is Coming",
+   "src_in": 0,
+   "frames": 168,
+   "tl_in": 732,
+   "level": -22.0,
+   "comp": {
+    "over_db": 6.0,
+    "ratio": 5.0
+   }
+  },
+  {
+   "idx": 5,
+   "key": "06",
+   "name": "Making Room",
+   "src_in": 0,
+   "frames": 168,
+   "tl_in": 900,
+   "level": -23.0,
+   "comp": {
+    "over_db": 7.0,
+    "ratio": 4.0
+   }
+  },
+  {
+   "idx": 6,
+   "key": "07",
+   "name": "Tea Between Us",
+   "src_in": 0,
+   "frames": 192,
+   "tl_in": 1068,
+   "level": -23.0,
+   "comp": {
+    "over_db": 7.0,
+    "ratio": 5.0
+   }
+  },
+  {
+   "idx": 7,
+   "key": "08",
+   "name": "At the Threshold",
+   "src_in": 0,
+   "frames": 192,
+   "tl_in": 1260,
+   "level": -26.0,
+   "comp": {
+    "over_db": 10.0,
+    "ratio": 3.0
+   }
+  }
+ ],
+ "title": {
+  "tl_in": 1464,
+  "fade_in": 24,
+  "hold": 60,
+  "fade_out": 24
+ },
+ "video_fade_in": {
+  "start": 12,
+  "frames": 36
+ },
+ "video_fade_out": {
+  "end": 1452,
+  "frames": 48
+ },
+ "audio_fade_in": 1.0,
+ "audio_fade_out": 2.5,
+ "target_lufs": -18.0,
+ "bed_near": [
+  [
+   0,
+   -70
+  ],
+  [
+   6.9,
+   -70
+  ],
+  [
+   8.45,
+   -25
+  ],
+  [
+   8.75,
+   -29
+  ],
+  [
+   9.7,
+   -70
+  ],
+  [
+   66.0,
+   -70
+  ]
+ ],
+ "bed_far": [
+  [
+   0,
+   -70
+  ],
+  [
+   7.9,
+   -70
+  ],
+  [
+   8.8,
+   -32
+  ],
+  [
+   15.2,
+   -32
+  ],
+  [
+   15.8,
+   -30
+  ],
+  [
+   22.2,
+   -30
+  ],
+  [
+   22.8,
+   -31
+  ],
+  [
+   30.2,
+   -31
+  ],
+  [
+   30.8,
+   -35
+  ],
+  [
+   37.2,
+   -35
+  ],
+  [
+   37.8,
+   -31
+  ],
+  [
+   52.2,
+   -31
+  ],
+  [
+   52.9,
+   -28
+  ],
+  [
+   60.5,
+   -28
+  ],
+  [
+   64.0,
+   -31
+  ],
+  [
+   66.0,
+   -70
+  ]
+ ],
+ "chimes": [
+  [
+   9.9,
+   -24.0
+  ],
+  [
+   61.3,
+   -31.0
+  ]
+ ]
+}
