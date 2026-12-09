@@ -5,15 +5,18 @@ edit decision list, grade, 4K reconstruction, sound mix, title, render and QC
 scripts. No media is stored here; the source clips and the finished film are in
 the Google Drive post-production folder.
 
-## Deliverables (Drive › A Place for You – Post Production)
+## Deliverables (Drive › A Place for You - Post Production › A Place for You – Final Film)
 
 | File | Use |
 |---|---|
-| `A Place for You – 2160p HEVC 10-bit.mp4` | Primary viewing master (UHD 3840×2160, 24 fps, HEVC Main10, AAC 320k) |
-| `A Place for You – 2160p H.264.mp4` | Maximum-compatibility UHD copy (High@5.2, 8-bit dithered) |
+| `A Place for You – 2160p H.264.mp4` | UHD 3840×2160, 24 fps, H.264 High@5.2, 8-bit dithered, AAC 320k (1.1 GB) |
 | `A Place for You – 1080p preview.mp4` | Light preview for phones and quick review |
-| `A Place for You – Mix 48k 24-bit.wav` | Final stereo mix |
-| ProRes 422 HQ master (5.7 GB) | Mezzanine: kept on the render machine, see delivery notes |
+| `A Place for You – Final Mix (48 kHz 24-bit).wav` | Final stereo mix |
+
+The ProRes 422 HQ master and the HEVC Main10 encode were not delivered: the
+render machine was stopped before they were copied. Both can be regenerated
+with `render_gpu.py render` and `encode_deliverables.sh` (about 9 minutes of
+render on an L4, plus encoding).
 
 Running time is 66 s: 0.5 s head black, 60.0 s of picture (1440 frames),
 then an end title outside the picture budget, as the handoff requires.
